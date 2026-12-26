@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Freelance marketplace landing page">
+  <title>Upwork Website</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav class="navbar">
+    <div class="container navbar__inner">
+
+      <a class="brand" href="#" aria-label="Homepage">
+        <span class="brand__mark">
+          <img src="https://t3.ftcdn.net/jpg/02/69/65/78/360_F_269657871_xXrBTKDoKtNsce5gq52cFWNQEBdg12op.jpg" alt="" height="50px">
+        </span>
+        <span>UP work</span>
+      </a>
+
+      <div class="navbar__links">
+        <a href="#categories">Hire talent</a>
+        <a href="#categories">Get outcomes</a>
+        <a href="#find-work">Find work</a>
+        <a href="#categories">Why Upwork</a>
+        <a href="#how-it-works">Pricing</a>
+        <a href="#freelancers">Enterprises</a>
+      </div>
+
+      <div class="navbar__actions">
+        <a href="#" class="button button--ghost">Log in</a>
+        <a href="#" class="button button--primary">Sign up</a>
+      </div>
+
+    </div>
+  </nav>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero__grid">
+
+        <!-- Text -->
+        <div class="hero__content">
+
+
+          <h1 class="hero__title">
+            Work at the speed of your ambition
+          </h1>
+
+          <p class="hero__text">
+            Hire expert freelancers for web development, design, marketing
+            and more — or find work that matches your skills and ambition.
+          </p>
+
+          <div class="hero__buttons">
+            <a href="#find-work" class="button button--primary button--large">
+              I Want to Hire
+            </a>
+            <a href="#categories" class="button button--outline button--large">
+              I Want to Work
+            </a>
+          </div>
+
+          <div class="hero__search">
+            <span class="hero__search-icon">⌕</span>
+            <input
+              type="search"
+              placeholder="Search for skills, jobs or services"
+              aria-label="Search for skills, jobs or services"
+            >
+            <button class="button button--primary" type="button">Search</button>
+          </div>
+
+          <div class="hero__chips" aria-label="Popular services">
+            <span>Website Design</span>
+            <span>WordPress</span>
+            <span>Logo Design</span>
+            <span>Video Editing</span>
+            <span>SEO</span>
+          </div>
+
+        </div>
+
+        <!-- User image -->
+        <div class="hero__visual">
+          <div class="hero__image-wrap">
+            <img
+              class="hero__image"
+              src="image.png"
+              alt="Freelancer working at a computer in a modern office"
+            >
+            <div class="hero__badge">
+              <strong>96%</strong>
+              <span>Job Success</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Platform statistics">
+      <div class="container stats__grid">
+
+        <div class="stat-card">
+          <span>Freelancers</span>
+          <strong>2.1M</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Jobs posted</span>
+          <strong>184K</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Client satisfaction</span>
+          <strong>4.8/5</strong>
+        </div>
+
+        <div class="stat-card">
+          <span>Paid to talent</span>
+          <strong>4.2B+</strong>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section__heading">
+          <div>
+            <span class="section__eyebrow">EXPLORE</span>
+            <h2>Popular talent categories</h2>
+            <p>Find professionals for the work you need.</p>
+          </div>
+        </div>
+
+        <div class="category-grid">
+          <article class="category-card">
+            <h3>Development & IT</h3>
+            <p>Web, mobile and software development.</p>
+          </article>
+
+          <article class="category-card">
+            <h3>Design & Creative</h3>
+            <p>UI/UX, branding and visual design.</p>
+          </article>
+
+          <article class="category-card">
+            <h3>Sales & Marketing</h3>
+            <p>SEO, advertising and growth experts.</p>
+          </article>
+
+          <article class="category-card">
+            <h3>Writing & Translation</h3>
+            <p>Content, copywriting and localization.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--light" id="how-it-works">
+      <div class="container">
+        <div class="section__heading">
+          <span class="section__eyebrow">SIMPLE PROCESS</span>
+          <h2>How it works</h2>
+        </div>
+
+        <div class="steps-grid">
+
+          <article class="step-card">
+            <span class="step-card__number">01</span>
+            <h3>Post a job</h3>
+            <p>Tell freelancers what you need and set your budget.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__number">02</span>
+            <h3>Choose your talent</h3>
+            <p>Review proposals, portfolios and freelancer profiles.</p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-card__number">03</span>
+            <h3>Get the work done</h3>
+            <p>Collaborate with your freelancer and approve the work.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="find-work">
+      <div class="container cta__inner">
+        <div>
+          <span class="section__eyebrow">READY TO START?</span>
+          <h2>Build your next project with great talent.</h2>
+          <p>Find the right skills or start your freelance journey today.</p>
+        </div>
+
+        <div class="cta__actions">
+          <a href="#" class="button button--primary button--large">Get started</a>
+          <a href="#" class="button button--outline button--large">Explore jobs</a>
+        </div>
+      </div>
+    </section>
+
+    <div id="freelancers"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <a class="brand brand--footer" href="#">UP work</a>
+        <p>Freelance work and independent talent marketplace.</p>
+      </div>
+
+      <div class="footer__links">
+        <a href="#categories">Categories</a>
+        <a href="#how-it-works">How it works</a>
+        <a href="#find-work">Find work</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
